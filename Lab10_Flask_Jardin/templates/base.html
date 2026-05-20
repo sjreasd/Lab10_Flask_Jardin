@@ -1,0 +1,9 @@
+<footer style="text-align:center; padding: 10px;">© 2025 Flask Activity</footer>
+
+{% for msg in messages %}
+<p style="color: red;">{{ msg }}</p>
+{% endfor %}
+
+{% if current_user.is_authenticated %}
+<p>Welcome, {{ current_user.email }}</p>
+{% endif %}

@@ -1,0 +1,11 @@
+/* Add Hover Effect to Nav Links */
+nav a:hover {
+    text-decoration: underline;
+    color: #FFA500;
+}
+
+
+/* Add Form Padding with CSS */
+form div {
+    margin-bottom: 10px;
+}
